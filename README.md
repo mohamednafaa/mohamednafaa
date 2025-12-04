@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hey there! 👋
+
+I'm Mohamed, a system administrator based in Brussels.
+
+I'm mostly working with Python, JavaScript & SQL
+
+I've got a bunch of pinned projects, but my favorite is ...
+
+If you want to collaborate, feel free to contact me! 
 
 <!--
 **mohamednafaa/mohamednafaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
